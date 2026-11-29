@@ -1,7 +1,7 @@
 # OEIS A004137: Wichmann ruler wording (not yet submitted)
 
 <!-- oeis-status:begin -->
-**OEIS status: not submitted** (lab registry, 28 Nov 2026).
+**OEIS status: not submitted** (lab registry, 29 Nov 2026).
 
 - [A004137](https://oeis.org/A004137), hypothesis of Oct 09 2011 false as worded (example in A193802): **candidate** (2026-11-15: owner 15 Nov 2026: no correction is too small; back to candidate, on hold with the doubts recorded). Certificate: partial.
 
